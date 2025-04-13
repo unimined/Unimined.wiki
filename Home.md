@@ -24,9 +24,6 @@ Welcome to Unimined, a unified Minecraft modding environment that supports both 
 * Paper
 
 ### Planned
-
-We are continuously expanding our support for other Minecraft modding platforms, including:
-
 * Better Bukkit-derivitive support
   * Spigot currently just kinda runs buildtools in the backround.
 * Sponge
