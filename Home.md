@@ -44,7 +44,7 @@ you can create a custom patching/transforming process for minecraft, for example
 
 you can either re-create a unimined build from a standard gradle project or,
 
-1. take one of the versions from [testing](./testing)
+1. take one of the versions from [testing](https://github.com/unimined/Unimined/tree/main/testing)
 1. remove `includeBuild('../../')` from `settings.gradle`
 1. put a proper version number for the plugin in `build.grade`
 
